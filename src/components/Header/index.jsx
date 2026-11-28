@@ -25,7 +25,7 @@ export function Header({ handleAddTask }) {
         className={styles.icon}
       />
 
-      <h1 className={styles.name}> Tugas Satriani</h1>
+      <h1 className={styles.name}> Tugas Harian</h1>
 
       <form onSubmit={handleSubmit} className={styles.newTaskForm}>
         <input
